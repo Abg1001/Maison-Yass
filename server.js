@@ -69,7 +69,10 @@ async function notifierTelegram(message) {
 // ===== MIDDLEWARES =====
 const allowedOrigins = [
   'https://maison-yass-admin.netlify.app',
-  'https://maison-yass-client.netlify.app'
+  'https://maison-yass-client.netlify.app',
+  'https://maisonyass.com',           // <-- Le nouveau site client
+  'https://www.maisonyass.com',       // <-- Version avec www
+  'https://admin.maisonyass.com'      // <-- Le futur site admin (si vous le configurez)
 ];
 
 app.use(cors({
